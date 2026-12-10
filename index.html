@@ -1962,7 +1962,7 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
     var vurl = it.getAttribute("data-video");
     /* /v/ 是 Cloudflare 上的分段播放路由；GitHub Pages 本身支持分段，直接用原路径 */
     if (vurl && vurl.indexOf("/v/") === 0 && /github\.io$/i.test(location.hostname)) {
-      vurl = vurl.slice(2);
+      vurl = vurl.slice(3);
     }
     if (isVideo && vurl) {
       if (lbVideo.getAttribute("src") !== vurl) {
@@ -1983,7 +1983,7 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
           var s = lbVideo.getAttribute("src") || "";
           if (s.indexOf("/v/") === 0 && !lbVideo.__fb) {
             lbVideo.__fb = true;
-            lbVideo.setAttribute("src", s.slice(2));
+            lbVideo.setAttribute("src", s.slice(3));
             var fp = lbVideo.play();
             if (fp && fp.catch) fp.catch(function () {});
           }
