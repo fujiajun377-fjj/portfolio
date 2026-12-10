@@ -1960,6 +1960,10 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
     var fullSrc = imgEl.getAttribute("data-full") || src;
     var isVideo = it.getAttribute("data-kind") === "video";
     var vurl = it.getAttribute("data-video");
+    /* /v/ 是 Cloudflare 上的分段播放路由；GitHub Pages 本身支持分段，直接用原路径 */
+    if (vurl && vurl.indexOf("/v/") === 0 && /github\.io$/i.test(location.hostname)) {
+      vurl = vurl.slice(2);
+    }
     if (isVideo && vurl) {
       if (lbVideo.getAttribute("src") !== vurl) {
         lbVideo.__fb = false;
