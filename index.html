@@ -1984,6 +1984,12 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
             if (fp && fp.catch) fp.catch(function () {});
           }
         });
+        lbVideo.addEventListener("progress", function () {
+          if (lbNote.hidden || !lbVideo.duration) return;
+          var buf = 0;
+          try { buf = lbVideo.buffered.length ? lbVideo.buffered.end(lbVideo.buffered.length - 1) : 0; } catch (e) {}
+          lbNote.textContent = "视频载入中… " + Math.min(99, Math.round((buf / lbVideo.duration) * 100)) + "%";
+        });
         lbVideo.addEventListener("loadeddata", clearNote);
         lbVideo.addEventListener("playing", clearNote);
         lbVideo.addEventListener("error", function () {
