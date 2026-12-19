@@ -494,6 +494,7 @@ html[data-theme="dark"] .irow{border-color:rgba(250,243,228,.22);}
   font-weight:700;font-size:6.5rem;line-height:.85;text-transform:uppercase;letter-spacing:-.02em;margin-top:.4rem;}
 .gpanel__desc{max-width:34rem;margin-top:1rem;font-size:1.1rem;line-height:1.5;opacity:.75;}
 .gpanel__grid{columns:3;column-gap:1.2rem;}
+.gpanel__grid.gpanel__grid--wide{columns:1;}
 .gsub{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
   margin:2.8rem 0 1.2rem;padding-bottom:.7rem;border-bottom:1px solid rgba(20,17,16,.16);}
 .gsub:first-of-type{margin-top:.6rem;}
@@ -677,7 +678,7 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
           <button class="slide" type="button" style="--frame:#f6a9c2" data-open="aigc" data-cursor-marquee-text="查看作品 →" aria-label="打开AIGC作品展示">
             <span class="slide__media"><img decoding="async" src="assets/img/006.webp" alt="AIGC封面" srcset="assets/img/c/006.webp 1000w, assets/img/006.webp 1600w" sizes="(max-width:700px) 80vw, 40vw"></span>
             <span class="slide__shade"></span>
-            <span class="slide__meta"><span>AIGC</span><span>15 组</span></span>
+            <span class="slide__meta"><span>AIGC</span><span>18 组</span></span>
             <span class="slide__title">AIGC</span>
           </button>
           <button class="slide" type="button" style="--frame:#e2c9a8" data-open="c4d" data-cursor-marquee-text="查看作品 →" aria-label="打开C4D建模作品展示">
@@ -1003,10 +1004,46 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
 
     <section class="gpanel" data-panel="aigc" aria-label="AIGC作品">
       <header class="gpanel__head">
-        <p class="eyebrow eyebrow--s">AIGC / 17</p>
+        <p class="eyebrow eyebrow--s">AIGC / 18</p>
         <h2 class="gpanel__title">AIGC</h2>
-        <p class="gpanel__desc">两套 IP 设计加五段短片：12 星座拟人、一组非遗题材角色，还有生成的运动镜头和日常 vlog。</p>
+        <p class="gpanel__desc">先在 Muse 无限画布里搭节点链路批量出片，再往下是两套 IP 设计加五段短片：12 星座拟人、一组非遗题材角色，还有生成的运动镜头和日常 vlog。</p>
       </header>
+      <div class="gsub">
+        <h3 class="gsub__title">Muse 无限画布</h3>
+        <p class="gsub__meta">节点式工作流 · 一条链路批量出片</p>
+      </div>
+      <div class="gpanel__grid gpanel__grid--wide">
+        <button class="gitem" type="button" data-kind="image" aria-label="放大查看 Muse 无限画布工作流">
+          <span class="gitem__ph"><img decoding="async" src="assets/img/t2/090.webp" alt="Muse 无限画布工作流" data-full="assets/img/090.webp" loading="lazy" srcset="assets/img/t/090.webp 560w, assets/img/t2/090.webp 900w, assets/img/090.webp 1600w" sizes="(max-width:900px) 92vw, 1080px"></span>
+          <span class="gitem__cap"><span>用画布串起「图 → 视频」链路</span><span>Muse · 无限画布</span></span>
+        </button>
+      </div>
+      <div class="gsub">
+        <h3 class="gsub__title">AIGC 视频</h3>
+        <p class="gsub__meta">AI 短片 · 5 条</p>
+      </div>
+      <div class="gpanel__grid">
+        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v06.mp4" aria-label="播放 湾区驻防">
+          <span class="gitem__ph"><img decoding="async" src="assets/img/t/ba2124bee9.webp" alt="湾区驻防" data-full="assets/img/ba2124bee9.webp" loading="lazy" srcset="assets/img/t/ba2124bee9.webp 560w, assets/img/t2/ba2124bee9.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
+          <span class="gitem__cap"><span>湾区驻防</span><span>AIGC · 科普短片</span></span>
+        </button>
+        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v07.mp4" aria-label="播放 醒狮少年">
+          <span class="gitem__ph"><img decoding="async" src="assets/img/t/006.webp" alt="醒狮少年" data-full="assets/img/006.webp" loading="lazy" srcset="assets/img/t/006.webp 560w, assets/img/t2/006.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
+          <span class="gitem__cap"><span>醒狮少年</span><span>AIGC · 角色动画</span></span>
+        </button>
+        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v08.mp4" aria-label="播放 舞台霓虹">
+          <span class="gitem__ph"><img decoding="async" src="assets/img/t/a3e9f4e7f0.webp" alt="舞台霓虹" data-full="assets/img/a3e9f4e7f0.webp" loading="lazy" srcset="assets/img/t/a3e9f4e7f0.webp 560w, assets/img/t2/a3e9f4e7f0.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
+          <span class="gitem__cap"><span>舞台霓虹</span><span>AIGC · 音乐短片</span></span>
+        </button>
+        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v14.mp4" aria-label="播放 探店 vlog">
+          <span class="gitem__ph"><img decoding="async" src="assets/img/t/087.webp" alt="探店 vlog" data-full="assets/img/087.webp" loading="lazy" srcset="assets/img/t/087.webp 560w, assets/img/t2/087.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
+          <span class="gitem__cap"><span>探店 vlog</span><span>AIGC · 探店短片</span></span>
+        </button>
+        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v16.mp4" aria-label="播放 窗边的我们">
+          <span class="gitem__ph"><img decoding="async" src="assets/img/t/089.webp" alt="窗边的我们" data-full="assets/img/089.webp" loading="lazy" srcset="assets/img/t/089.webp 560w, assets/img/t2/089.webp 720w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
+          <span class="gitem__cap"><span>窗边的我们</span><span>AIGC · 人像短片</span></span>
+        </button>
+      </div>
       <div class="gsub">
         <h3 class="gsub__title">12 星座 IP</h3>
         <p class="gsub__meta">星座拟人 · 6 组</p>
@@ -1065,32 +1102,6 @@ html.gallery-open,html.gallery-open body{overflow:hidden;}
         <button class="gitem" type="button" data-kind="image" aria-label="放大查看 非遗群像">
           <span class="gitem__ph"><img decoding="async" src="assets/img/t/00896b68dc.webp" alt="非遗群像" data-full="assets/img/00896b68dc.webp" loading="lazy" srcset="assets/img/t/00896b68dc.webp 560w, assets/img/t2/00896b68dc.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"></span>
           <span class="gitem__cap"><span>非遗群像</span><span>AIGC · 群像</span></span>
-        </button>
-      </div>
-      <div class="gsub">
-        <h3 class="gsub__title">AIGC 视频</h3>
-        <p class="gsub__meta">AI 短片 · 5 条</p>
-      </div>
-      <div class="gpanel__grid">
-        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v06.mp4" aria-label="播放 湾区驻防">
-          <span class="gitem__ph"><img decoding="async" src="assets/img/t/ba2124bee9.webp" alt="湾区驻防" data-full="assets/img/ba2124bee9.webp" loading="lazy" srcset="assets/img/t/ba2124bee9.webp 560w, assets/img/t2/ba2124bee9.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
-          <span class="gitem__cap"><span>湾区驻防</span><span>AIGC · 科普短片</span></span>
-        </button>
-        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v07.mp4" aria-label="播放 醒狮少年">
-          <span class="gitem__ph"><img decoding="async" src="assets/img/t/006.webp" alt="醒狮少年" data-full="assets/img/006.webp" loading="lazy" srcset="assets/img/t/006.webp 560w, assets/img/t2/006.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
-          <span class="gitem__cap"><span>醒狮少年</span><span>AIGC · 角色动画</span></span>
-        </button>
-        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v08.mp4" aria-label="播放 舞台霓虹">
-          <span class="gitem__ph"><img decoding="async" src="assets/img/t/a3e9f4e7f0.webp" alt="舞台霓虹" data-full="assets/img/a3e9f4e7f0.webp" loading="lazy" srcset="assets/img/t/a3e9f4e7f0.webp 560w, assets/img/t2/a3e9f4e7f0.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
-          <span class="gitem__cap"><span>舞台霓虹</span><span>AIGC · 音乐短片</span></span>
-        </button>
-        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v14.mp4" aria-label="播放 探店 vlog">
-          <span class="gitem__ph"><img decoding="async" src="assets/img/t/087.webp" alt="探店 vlog" data-full="assets/img/087.webp" loading="lazy" srcset="assets/img/t/087.webp 560w, assets/img/t2/087.webp 900w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
-          <span class="gitem__cap"><span>探店 vlog</span><span>AIGC · 探店短片</span></span>
-        </button>
-        <button class="gitem" type="button" data-kind="video" data-video="/v/assets/video/v16.mp4" aria-label="播放 窗边的我们">
-          <span class="gitem__ph"><img decoding="async" src="assets/img/t/089.webp" alt="窗边的我们" data-full="assets/img/089.webp" loading="lazy" srcset="assets/img/t/089.webp 560w, assets/img/t2/089.webp 720w" sizes="(max-width:600px) 45vw, (max-width:1100px) 32vw, 30vw"><span class="gitem__play" aria-hidden="true"></span></span>
-          <span class="gitem__cap"><span>窗边的我们</span><span>AIGC · 人像短片</span></span>
         </button>
       </div>
     </section>
